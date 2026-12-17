@@ -66,3 +66,6 @@ Write both files with the Write tool (writing through the shell is blocked).
 - App: Wahaj (Arabic bookstore app). If login is required, log in with the demo account: email demo@example.com, password wahaj1234. Do not use any real customer account, do not place real orders or payments; stop before confirming any purchase.
 - Explore in Arabic where possible: browse books/categories, open a book, search, cart flow up to (not including) payment confirmation, profile/orders screens reachable with the demo account.
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
+
+Correction: Wahaj is an Arabic RTL ERP/POS for shops (sales, inventory, debts, reports), not a bookstore. Explore sell/products/debts/reports/settings with the demo account; do not confirm real sales/payments.
+
