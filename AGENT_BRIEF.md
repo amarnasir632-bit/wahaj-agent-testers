@@ -60,4 +60,9 @@ Write both files with the Write tool (writing through the shell is blocked).
    - Device-specific layout problems (same format, shorter).
    - The persona's opinion in their own words: would they keep the app? score /10.
 2. `results/<persona>/findings.json`:
+
+
+## Wahaj app (this run)
+- App: Wahaj (Arabic bookstore app). If login is required, log in with the demo account: email demo@example.com, password wahaj1234. Do not use any real customer account, do not place real orders or payments; stop before confirming any purchase.
+- Explore in Arabic where possible: browse books/categories, open a book, search, cart flow up to (not including) payment confirmation, profile/orders screens reachable with the demo account.
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
